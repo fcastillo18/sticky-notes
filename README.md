@@ -9,6 +9,8 @@ Built with **Vite + React + TypeScript** and **no UI or drag-and-drop libraries*
 the interaction (drag-to-create, move, resize, trash-drop) is engineered by hand
 on top of plain mouse events, which is the point of the exercise.
 
+![Sticky Notes board with several notes of different colors and sizes](docs/screenshot.png)
+
 ## Features
 
 All four required behaviors plus four optional bonuses:

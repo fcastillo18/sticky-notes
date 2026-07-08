@@ -41,7 +41,7 @@ the next phase off `main` only after the previous phase's PR has merged.
 
 ### Phase 2 - Core logic (`feat/core-logic`) · 🔧
 - [x] 2.1 Define the Note domain types
-- [ ] 2.2 Implement the pure notes reducer
+- [x] 2.2 Implement the pure notes reducer
 - [ ] 2.3 Write unit tests for the notes reducer
 - [ ] 2.4 Add the mock async REST API for persistence
 

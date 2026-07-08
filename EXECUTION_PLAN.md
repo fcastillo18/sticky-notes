@@ -47,7 +47,7 @@ the next phase off `main` only after the previous phase's PR has merged.
 
 ### Phase 3 - Interaction (`feat/interaction`) · 🔧
 - [x] 3.1 Add the `useDraggable` hook for drag-to-move
-- [ ] 3.2 Add the `useResizable` hook for drag-to-resize
+- [x] 3.2 Add the `useResizable` hook for drag-to-resize
 - [ ] 3.3 Add geometry utils for trash-zone overlap detection
 
 ### Phase 4 - UI (`feat/ui`) · ⬜

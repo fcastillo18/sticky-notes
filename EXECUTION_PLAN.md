@@ -30,7 +30,7 @@ the next phase off `main` only after the previous phase's PR has merged.
 | 1 | Foundation | `feat/foundation` | main | 1-2 | ✅ |
 | 2 | Core logic | `feat/core-logic` | main | 3-6 | ✅ |
 | 3 | Interaction | `feat/interaction` | main | 7-9 | ✅ |
-| 4 | UI | `feat/ui` | main | 10-15 | ⬜ |
+| 4 | UI | `feat/ui` | main | 10-15 | 🔧 |
 | 5 | Docs | `docs/architecture` | main | 16 | ⬜ |
 
 ## Tasks
@@ -50,8 +50,8 @@ the next phase off `main` only after the previous phase's PR has merged.
 - [x] 3.2 Add the `useResizable` hook for drag-to-resize
 - [x] 3.3 Add geometry utils for trash-zone overlap detection
 
-### Phase 4 - UI (`feat/ui`) · ⬜
-- [ ] 4.1 Implement the `StickyNote` component
+### Phase 4 - UI (`feat/ui`) · 🔧
+- [x] 4.1 Implement the `StickyNote` component
 - [ ] 4.2 Write component tests for `StickyNote`
 - [ ] 4.3 Implement the `TrashZone` component
 - [ ] 4.4 Implement the `Board` (create-by-drag, move/resize/delete wiring)

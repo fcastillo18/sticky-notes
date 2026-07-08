@@ -3,13 +3,12 @@ import type { MouseEvent as ReactMouseEvent } from "react";
 import { StickyNote } from "./StickyNote";
 import { TrashZone } from "./TrashZone";
 import { MIN_NOTE_WIDTH, MIN_NOTE_HEIGHT } from "../types/note";
-import type { Note, NoteColor } from "../types/note";
+import type { Note } from "../types/note";
 import { rectsOverlap, toBoardRelativeRect } from "../utils/geometry";
 import type { Rect } from "../utils/geometry";
 
 interface BoardProps {
   notes: Note[];
-  activeColor: NoteColor;
   onCreateNote: (rect: Rect) => void;
   onMoveNote: (id: string, x: number, y: number) => void;
   onResizeNote: (id: string, width: number, height: number) => void;

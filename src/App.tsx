@@ -132,16 +132,22 @@ function App() {
       </header>
 
       <main className="board-wrapper">
-        <Board
-          notes={state.notes}
-          activeColor={activeColor}
-          onCreateNote={handleCreateNote}
-          onMoveNote={handleMoveNote}
-          onResizeNote={handleResizeNote}
-          onDeleteNote={handleDeleteNote}
-          onTextChange={handleTextChange}
-          onSelectNote={handleSelectNote}
-        />
+        {loadStatus === "loading" ? (
+          // Board mounts only after persisted notes have loaded, so a note
+          // created during the load window can't be silently replaced by
+          // the LOAD_NOTES dispatch.
+          <div className="board" aria-busy="true" />
+        ) : (
+          <Board
+            notes={state.notes}
+            onCreateNote={handleCreateNote}
+            onMoveNote={handleMoveNote}
+            onResizeNote={handleResizeNote}
+            onDeleteNote={handleDeleteNote}
+            onTextChange={handleTextChange}
+            onSelectNote={handleSelectNote}
+          />
+        )}
       </main>
     </div>
   );

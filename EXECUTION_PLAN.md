@@ -30,7 +30,7 @@ the next phase off `main` only after the previous phase's PR has merged.
 | 1 | Foundation | `feat/foundation` | main | 1-2 | ✅ |
 | 2 | Core logic | `feat/core-logic` | main | 3-6 | ✅ |
 | 3 | Interaction | `feat/interaction` | main | 7-9 | ✅ |
-| 4 | UI | `feat/ui` | main | 10-15 | 🔧 |
+| 4 | UI | `feat/ui` | main | 10-15 | ✅ |
 | 5 | Docs | `docs/architecture` | main | 16 | ⬜ |
 
 ## Tasks
@@ -50,7 +50,7 @@ the next phase off `main` only after the previous phase's PR has merged.
 - [x] 3.2 Add the `useResizable` hook for drag-to-resize
 - [x] 3.3 Add geometry utils for trash-zone overlap detection
 
-### Phase 4 - UI (`feat/ui`) · 🔧
+### Phase 4 - UI (`feat/ui`) · ✅
 - [x] 4.1 Implement the `StickyNote` component
 - [x] 4.2 Write component tests for `StickyNote`
 - [x] 4.3 Implement the `TrashZone` component
@@ -70,6 +70,7 @@ Append one row per phase as its PR merges.
 | 1 | feat/foundation | #2 | 2026-07-08 | Vite 8 + React 19 + TS 6; Vitest/RTL/jsdom. Addressed review: vitest/globals type, --passWithNoTests. |
 | 2 | feat/core-logic | #3 | 2026-07-08 | Note types, pure reducer (8 tests), mock async API. Local review: no findings. |
 | 3 | feat/interaction | #4 | 2026-07-08 | useDraggable + useResizable, geometry utils. Local review: no findings. |
+| 4 | feat/ui | #5 | 2026-07-08 | StickyNote/TrashZone/Board/App + styles (11 tests). Live browser-validated. Review fix: mount Board only after load (load-vs-create race); dropped dead activeColor prop. |
 
 ## Definition of done (per phase)
 

@@ -26,14 +26,14 @@ All four required behaviors plus four optional bonuses:
 
 ## Quick start
 
-Requires Node.js 18+ and npm.
+Requires Node.js 18+ and pnpm.
 
 ```bash
-npm install      # install dependencies
-npm run dev      # start the dev server (http://localhost:5173)
-npm test         # run the test suite once
-npm run build    # type-check + production build
-npx tsc -b       # type-check only
+pnpm install         # install dependencies
+pnpm dev             # start the dev server (http://localhost:5173)
+pnpm test            # run the test suite once
+pnpm build           # type-check + production build
+pnpm exec tsc -b     # type-check only
 ```
 
 ## Browser support
@@ -98,7 +98,7 @@ src/
 
 ## Testing
 
-`npm test` runs 11 tests (Vitest + React Testing Library + jsdom): 8 reducer
+`pnpm test` runs 11 tests (Vitest + React Testing Library + jsdom): 8 reducer
 unit tests and 3 `StickyNote` component tests, including one that simulates a
 full drag (`mouseDown` → `mouseMove` on `window` → `mouseUp`) and asserts the
 exact committed position, which is what proves the drag math.

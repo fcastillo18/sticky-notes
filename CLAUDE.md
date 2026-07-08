@@ -10,7 +10,7 @@ Behavioral guidelines to reduce common LLM coding mistakes. Merge with project-s
 Single-page sticky-notes app (desktop only, min 1024×768, latest Chrome/Firefox/Edge). Build
 per `EXECUTION_PLAN.md`.
 
-**Stack:** Vite + React + TypeScript. Node 18+, npm.
+**Stack:** Vite + React + TypeScript. Node 18+, pnpm.
 
 **Hard constraint:** No UI or drag/drop libraries (react-dnd, framer-motion, etc.) — the
 exercise is to engineer the interaction by hand. Use custom hooks (`useDraggable`,
@@ -27,10 +27,10 @@ exercise is to engineer the interaction by hand. Use custom hooks (`useDraggable
   re-render during a drag.
 
 **Commands:**
-- `npm run dev` — local dev server
-- `npm test` — run Vitest once (v1 target: 11 passing)
-- `npm run build` — production build
-- `npx tsc -b` — type-check
+- `pnpm dev` — local dev server
+- `pnpm test` — run Vitest once (v1 target: 11 passing)
+- `pnpm build` — production build
+- `pnpm exec tsc -b` — type-check
 
 ## 1. Think Before Coding
 

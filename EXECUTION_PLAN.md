@@ -29,7 +29,7 @@ the next phase off `main` only after the previous phase's PR has merged.
 |---|-------|--------|------|---------|--------|
 | 1 | Foundation | `feat/foundation` | main | 1-2 | ✅ |
 | 2 | Core logic | `feat/core-logic` | main | 3-6 | ✅ |
-| 3 | Interaction | `feat/interaction` | main | 7-9 | ⬜ |
+| 3 | Interaction | `feat/interaction` | main | 7-9 | 🔧 |
 | 4 | UI | `feat/ui` | main | 10-15 | ⬜ |
 | 5 | Docs | `docs/architecture` | main | 16 | ⬜ |
 
@@ -45,8 +45,8 @@ the next phase off `main` only after the previous phase's PR has merged.
 - [x] 2.3 Write unit tests for the notes reducer
 - [x] 2.4 Add the mock async REST API for persistence
 
-### Phase 3 - Interaction (`feat/interaction`) · ⬜
-- [ ] 3.1 Add the `useDraggable` hook for drag-to-move
+### Phase 3 - Interaction (`feat/interaction`) · 🔧
+- [x] 3.1 Add the `useDraggable` hook for drag-to-move
 - [ ] 3.2 Add the `useResizable` hook for drag-to-resize
 - [ ] 3.3 Add geometry utils for trash-zone overlap detection
 

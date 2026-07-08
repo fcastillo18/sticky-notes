@@ -37,7 +37,7 @@ the next phase off `main` only after the previous phase's PR has merged.
 
 ### Phase 1 - Foundation (`feat/foundation`) · 🔧
 - [x] 1.1 Scaffold the project with Vite + React + TypeScript
-- [ ] 1.2 Add testing setup (Vitest, RTL, jsdom)
+- [x] 1.2 Add testing setup (Vitest, RTL, jsdom)
 
 ### Phase 2 - Core logic (`feat/core-logic`) · ⬜
 - [ ] 2.1 Define the Note domain types

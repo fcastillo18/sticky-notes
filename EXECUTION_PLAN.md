@@ -27,7 +27,7 @@ the next phase off `main` only after the previous phase's PR has merged.
 
 | # | Phase | Branch | Base | Commits | Status |
 |---|-------|--------|------|---------|--------|
-| 1 | Foundation | `feat/foundation` | main | 1-2 | 🔧 |
+| 1 | Foundation | `feat/foundation` | main | 1-2 | ✅ |
 | 2 | Core logic | `feat/core-logic` | main | 3-6 | ⬜ |
 | 3 | Interaction | `feat/interaction` | main | 7-9 | ⬜ |
 | 4 | UI | `feat/ui` | main | 10-15 | ⬜ |
@@ -35,7 +35,7 @@ the next phase off `main` only after the previous phase's PR has merged.
 
 ## Tasks
 
-### Phase 1 - Foundation (`feat/foundation`) · 🔧
+### Phase 1 - Foundation (`feat/foundation`) · ✅
 - [x] 1.1 Scaffold the project with Vite + React + TypeScript
 - [x] 1.2 Add testing setup (Vitest, RTL, jsdom)
 
@@ -67,7 +67,7 @@ Append one row per phase as its PR merges.
 
 | Phase | Branch | PR | Merged | Notes |
 |-------|--------|----|--------|-------|
-| | | | | |
+| 1 | feat/foundation | #2 | 2026-07-08 | Vite 8 + React 19 + TS 6; Vitest/RTL/jsdom. Addressed review: vitest/globals type, --passWithNoTests. |
 
 ## Definition of done (per phase)
 

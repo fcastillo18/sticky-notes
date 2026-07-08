@@ -54,7 +54,7 @@ the next phase off `main` only after the previous phase's PR has merged.
 - [x] 4.1 Implement the `StickyNote` component
 - [x] 4.2 Write component tests for `StickyNote`
 - [x] 4.3 Implement the `TrashZone` component
-- [ ] 4.4 Implement the `Board` (create-by-drag, move/resize/delete wiring)
+- [x] 4.4 Implement the `Board` (create-by-drag, move/resize/delete wiring)
 - [ ] 4.5 Wire up `App` with reducer, persistence and color toolbar
 - [ ] 4.6 Add global styles for board, notes and toolbar
 

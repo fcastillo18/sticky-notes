@@ -31,7 +31,7 @@ the next phase off `main` only after the previous phase's PR has merged.
 | 2 | Core logic | `feat/core-logic` | main | 3-6 | ✅ |
 | 3 | Interaction | `feat/interaction` | main | 7-9 | ✅ |
 | 4 | UI | `feat/ui` | main | 10-15 | ✅ |
-| 5 | Docs | `docs/architecture` | main | 16 | ⬜ |
+| 5 | Docs | `docs/architecture` | main | 16 | ✅ |
 
 ## Tasks
 
@@ -58,8 +58,8 @@ the next phase off `main` only after the previous phase's PR has merged.
 - [x] 4.5 Wire up `App` with reducer, persistence and color toolbar
 - [x] 4.6 Add global styles for board, notes and toolbar
 
-### Phase 5 - Docs (`docs/architecture`) · ⬜
-- [ ] 5.1 Add the README with a 2-3 paragraph architecture description
+### Phase 5 - Docs (`docs/architecture`) · ✅
+- [x] 5.1 Add the README with a 2-3 paragraph architecture description
 
 ## Progress log
 
@@ -71,6 +71,7 @@ Append one row per phase as its PR merges.
 | 2 | feat/core-logic | #3 | 2026-07-08 | Note types, pure reducer (8 tests), mock async API. Local review: no findings. |
 | 3 | feat/interaction | #4 | 2026-07-08 | useDraggable + useResizable, geometry utils. Local review: no findings. |
 | 4 | feat/ui | #5 | 2026-07-08 | StickyNote/TrashZone/Board/App + styles (11 tests). Live browser-validated. Review fix: mount Board only after load (load-vs-create race); dropped dead activeColor prop. |
+| 5 | docs/architecture | #6 | 2026-07-08 | README with full architecture description, feature list, project structure, and testing notes. All 5 phases complete. |
 
 ## Definition of done (per phase)
 

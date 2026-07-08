@@ -29,7 +29,7 @@ the next phase off `main` only after the previous phase's PR has merged.
 |---|-------|--------|------|---------|--------|
 | 1 | Foundation | `feat/foundation` | main | 1-2 | ✅ |
 | 2 | Core logic | `feat/core-logic` | main | 3-6 | ✅ |
-| 3 | Interaction | `feat/interaction` | main | 7-9 | ⬜ |
+| 3 | Interaction | `feat/interaction` | main | 7-9 | ✅ |
 | 4 | UI | `feat/ui` | main | 10-15 | ⬜ |
 | 5 | Docs | `docs/architecture` | main | 16 | ⬜ |
 
@@ -45,10 +45,10 @@ the next phase off `main` only after the previous phase's PR has merged.
 - [x] 2.3 Write unit tests for the notes reducer
 - [x] 2.4 Add the mock async REST API for persistence
 
-### Phase 3 - Interaction (`feat/interaction`) · ⬜
-- [ ] 3.1 Add the `useDraggable` hook for drag-to-move
-- [ ] 3.2 Add the `useResizable` hook for drag-to-resize
-- [ ] 3.3 Add geometry utils for trash-zone overlap detection
+### Phase 3 - Interaction (`feat/interaction`) · ✅
+- [x] 3.1 Add the `useDraggable` hook for drag-to-move
+- [x] 3.2 Add the `useResizable` hook for drag-to-resize
+- [x] 3.3 Add geometry utils for trash-zone overlap detection
 
 ### Phase 4 - UI (`feat/ui`) · ⬜
 - [ ] 4.1 Implement the `StickyNote` component
@@ -69,6 +69,7 @@ Append one row per phase as its PR merges.
 |-------|--------|----|--------|-------|
 | 1 | feat/foundation | #2 | 2026-07-08 | Vite 8 + React 19 + TS 6; Vitest/RTL/jsdom. Addressed review: vitest/globals type, --passWithNoTests. |
 | 2 | feat/core-logic | #3 | 2026-07-08 | Note types, pure reducer (8 tests), mock async API. Local review: no findings. |
+| 3 | feat/interaction | #4 | 2026-07-08 | useDraggable + useResizable, geometry utils. Local review: no findings. |
 
 ## Definition of done (per phase)
 

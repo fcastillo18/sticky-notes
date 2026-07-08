@@ -28,7 +28,7 @@ the next phase off `main` only after the previous phase's PR has merged.
 | # | Phase | Branch | Base | Commits | Status |
 |---|-------|--------|------|---------|--------|
 | 1 | Foundation | `feat/foundation` | main | 1-2 | ✅ |
-| 2 | Core logic | `feat/core-logic` | main | 3-6 | ⬜ |
+| 2 | Core logic | `feat/core-logic` | main | 3-6 | 🔧 |
 | 3 | Interaction | `feat/interaction` | main | 7-9 | ⬜ |
 | 4 | UI | `feat/ui` | main | 10-15 | ⬜ |
 | 5 | Docs | `docs/architecture` | main | 16 | ⬜ |
@@ -39,8 +39,8 @@ the next phase off `main` only after the previous phase's PR has merged.
 - [x] 1.1 Scaffold the project with Vite + React + TypeScript
 - [x] 1.2 Add testing setup (Vitest, RTL, jsdom)
 
-### Phase 2 - Core logic (`feat/core-logic`) · ⬜
-- [ ] 2.1 Define the Note domain types
+### Phase 2 - Core logic (`feat/core-logic`) · 🔧
+- [x] 2.1 Define the Note domain types
 - [ ] 2.2 Implement the pure notes reducer
 - [ ] 2.3 Write unit tests for the notes reducer
 - [ ] 2.4 Add the mock async REST API for persistence

@@ -33,6 +33,11 @@ export function Board({
   const [draftRect, setDraftRect] = useState<DraftRect | null>(null);
   const [isOverTrash, setIsOverTrash] = useState(false);
   const draggedNoteRef = useRef<{ id: string; rect: Rect } | null>(null);
+  // Read inside callbacks instead of closing over `notes` directly, so those
+  // callbacks don't get a new identity (and defeat StickyNote's memo) every
+  // time any note changes.
+  const notesRef = useRef(notes);
+  notesRef.current = notes;
 
   const getTrashRectRelativeToBoard = useCallback((): Rect | null => {
     if (!boardRef.current || !trashRef.current) return null;
@@ -87,7 +92,7 @@ export function Board({
   // --- Track a note being dragged, to detect hover over the trash zone ---
   const handleNoteDragMove = useCallback(
     (id: string, x: number, y: number) => {
-      const note = notes.find((n) => n.id === id);
+      const note = notesRef.current.find((n) => n.id === id);
       if (!note) return;
       const rect: Rect = { x, y, width: note.width, height: note.height };
       draggedNoteRef.current = { id, rect };
@@ -95,13 +100,13 @@ export function Board({
       const trashRect = getTrashRectRelativeToBoard();
       setIsOverTrash(!!trashRect && rectsOverlap(rect, trashRect));
     },
-    [getTrashRectRelativeToBoard, notes],
+    [getTrashRectRelativeToBoard],
   );
 
   const handleNoteMove = useCallback(
     (id: string, x: number, y: number) => {
       const trashRect = getTrashRectRelativeToBoard();
-      const note = notes.find((n) => n.id === id);
+      const note = notesRef.current.find((n) => n.id === id);
       const rect: Rect = note
         ? { x, y, width: note.width, height: note.height }
         : { x, y, width: 0, height: 0 };
@@ -115,7 +120,7 @@ export function Board({
       }
       onMoveNote(id, x, y);
     },
-    [getTrashRectRelativeToBoard, notes, onDeleteNote, onMoveNote],
+    [getTrashRectRelativeToBoard, onDeleteNote, onMoveNote],
   );
 
   return (

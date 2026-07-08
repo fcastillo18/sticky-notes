@@ -1,4 +1,4 @@
-import { useEffect, useReducer, useRef, useState } from "react";
+import { useCallback, useEffect, useReducer, useRef, useState } from "react";
 import { Board } from "./components/Board";
 import { notesReducer, initialNotesState } from "./state/notesReducer";
 import { fetchNotes, saveNotes } from "./services/notesApi";
@@ -60,39 +60,47 @@ function App() {
     };
   }, [state.notes]);
 
-  const handleCreateNote = (rect: Rect) => {
-    const note: Note = {
-      id: createId(),
-      x: rect.x,
-      y: rect.y,
-      width: rect.width,
-      height: rect.height,
-      text: "",
-      color: activeColor,
-      zIndex: 0, // reducer assigns the real zIndex
-    };
-    dispatch({ type: "ADD_NOTE", payload: note });
-  };
+  // Stable across renders (dispatch never changes) so StickyNote's
+  // React.memo isn't defeated by new callback identities on every commit.
+  const handleCreateNote = useCallback(
+    (rect: Rect) => {
+      const note: Note = {
+        id: createId(),
+        x: rect.x,
+        y: rect.y,
+        width: rect.width,
+        height: rect.height,
+        text: "",
+        color: activeColor,
+        zIndex: 0, // reducer assigns the real zIndex
+      };
+      dispatch({ type: "ADD_NOTE", payload: note });
+    },
+    [activeColor],
+  );
 
-  const handleMoveNote = (id: string, x: number, y: number) => {
+  const handleMoveNote = useCallback((id: string, x: number, y: number) => {
     dispatch({ type: "MOVE_NOTE", payload: { id, x, y } });
-  };
+  }, []);
 
-  const handleResizeNote = (id: string, width: number, height: number) => {
-    dispatch({ type: "RESIZE_NOTE", payload: { id, width, height } });
-  };
+  const handleResizeNote = useCallback(
+    (id: string, width: number, height: number) => {
+      dispatch({ type: "RESIZE_NOTE", payload: { id, width, height } });
+    },
+    [],
+  );
 
-  const handleDeleteNote = (id: string) => {
+  const handleDeleteNote = useCallback((id: string) => {
     dispatch({ type: "DELETE_NOTE", payload: { id } });
-  };
+  }, []);
 
-  const handleTextChange = (id: string, text: string) => {
+  const handleTextChange = useCallback((id: string, text: string) => {
     dispatch({ type: "UPDATE_TEXT", payload: { id, text } });
-  };
+  }, []);
 
-  const handleSelectNote = (id: string) => {
+  const handleSelectNote = useCallback((id: string) => {
     dispatch({ type: "BRING_TO_FRONT", payload: { id } });
-  };
+  }, []);
 
   return (
     <div className="app">
